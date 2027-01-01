@@ -59,8 +59,8 @@ complex asset list math to happen.
 On the simple side, if you just want to look for The the combined results of
 asset lists 1 or 2, you would perform:
 ``('asset', '~', ('or', 1, 2))``.
-Note the tilda, informing the filtering engine that it will need to perform some
-sort of calculation first.  The tilda is only used when using the asset filter.
+Note the tilde, informing the filtering engine that it will need to perform some
+sort of calculation first.  The tilde is only used when using the asset filter.
 
 Now for a more complex calculation, you could look for the IPs that exist in
 both 1 or 2, but not 3:

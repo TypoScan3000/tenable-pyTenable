@@ -48,7 +48,7 @@ class SynchronizationAPI(APIEndpoint):
         Args:
             sync_id (str, optional):
             after (str, optional):
-                Retreive the jobs in the listing after this one.  used in pagination.
+                Retrieve the jobs in the listing after this one.  used in pagination.
             limit (int, 25):
                 Collect job objects until the limit is reached for the page.
             states (list[str], optional):
@@ -77,7 +77,7 @@ class SynchronizationAPI(APIEndpoint):
 
     def get(self, sync_id: str, job_id: UUID | str) -> Job:
         """
-        Retreives the details about a specific job
+        Retrieves the details about a specific job
 
         Args:
             sync_id (str):
@@ -106,7 +106,7 @@ class SynchronizationAPI(APIEndpoint):
 
         Args:
             sync_id (str):
-                The synchonization id
+                The synchronization id
             submission_timeout (int, 1800):
                 The number of seconds to wait after a chunk has been uploaded before
                 automatically terminating the job.  This timeout allows for automatic
@@ -243,7 +243,7 @@ class SynchronizationAPI(APIEndpoint):
         return_json: bool = False,
     ) -> JobLogIterator | list[LogLine]:
         """
-        Retreives the audit logs for the requested synchronization job.
+        Retrieves the audit logs for the requested synchronization job.
 
         Args:
             sync_id (str):

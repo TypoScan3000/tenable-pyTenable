@@ -42,7 +42,7 @@ class AssetsAPI(TIOEndpoint):
         Deletes the asset.
 
         NOTE: This method is simply a link to the bulk delete API with the appropriate
-              filter pre-populated.  This is here for backwards-compatability reasons
+              filter pre-populated.  This is here for backwards-compatibility reasons
               as the older workbench API has been removed.  It's highly recommended to
               move to the bulk delete endpoint instead.
 

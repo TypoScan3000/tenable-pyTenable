@@ -39,7 +39,7 @@ class JobManager:
     potential issues early and relay back to the developer what went wrong.
 
     The JobManager is returned by default when creating a new job with
-    ``tvm.sync.create``` and working within the JobManager should be a simple mastter
+    ``tvm.sync.create``` and working within the JobManager should be a simple matter
     of using the ``with`` statement to enter the job.
 
         >>> job = tvm.sync.create('example_id')
@@ -51,7 +51,7 @@ class JobManager:
 
     Attributes:
         sync_id (str):
-            The synchonization id of the job
+            The synchronization id of the job
         uuid (UUID):
             The job UUID
         chunk_id (int):
@@ -61,7 +61,7 @@ class JobManager:
             failing.  Defaults to ``3`` attempts.
         terminate_on_failure (bool):
             Should the job be terminated when a error or some other exception has
-            occured?  The default is ``True``.
+            occurred?  The default is ``True``.
         object_map (dict[str, BaseModel]):
             The data-type to data-model map to use when adding and validating objects
             into the job.

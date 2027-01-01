@@ -75,7 +75,7 @@ class PluginIterator(TIOIterator):
             self._populate_family_cache()
 
         # If the map-table exists, then graft on the plugin family information
-        # on to to the item.
+        # on to the item.
         if self._maptable:
             try:
                 fid = self._maptable['plugins'][item['id']]

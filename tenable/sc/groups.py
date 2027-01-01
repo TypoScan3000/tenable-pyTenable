@@ -63,7 +63,7 @@ class GroupAPI(SCEndpoint):
             dashboards (list, optional):
                 List of dashboard ids to allow this group to access.
             lce_ids (list, optional):
-                List of LCE ionstance ids to allow this group to access.
+                List of LCE instance ids to allow this group to access.
             query_ids (list, optional):
                 List of query ids to allow this group to access.
             report_cards (list, optional):
@@ -128,7 +128,7 @@ class GroupAPI(SCEndpoint):
             dashboards (list, optional):
                 List of dashboard ids to allow this group to access.
             lce_ids (list, optional):
-                List of LCE ionstance ids to allow this group to access.
+                List of LCE instance ids to allow this group to access.
             name (str, optional):
                 The name of the user group
             query_ids (list, optional):

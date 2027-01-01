@@ -145,7 +145,7 @@ class OrganizationAPI(SCEndpoint):
                 ``('SANS', 'https://isc.sans.edu/ipinfo.html?ip=%IP%')``
             lce_ids (list, optional):
                 What Log Correlation Engines (if any) should this organization
-                be allowed to access?  If left unspecified no LCE engined will
+                be allowed to access?  If left unspecified no LCE engines will
                 be granted to this organization.
             ldap_ids (list, optional):
                 What ldap server configuration ids should be used with this
@@ -280,7 +280,7 @@ class OrganizationAPI(SCEndpoint):
                 SecurityCenter is desired.
             lce_ids (list, optional):
                 What Log Correlation Engines (if any) should this organization
-                be allowed to access?  If left unspecified no LCE engined will
+                be allowed to access?  If left unspecified no LCE engines will
                 be granted to this organization.
             ldap_ids (list, optional):
                 What ldap server configuration ids should be used with this

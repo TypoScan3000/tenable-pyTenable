@@ -358,7 +358,7 @@ class AssetListAPI(SCEndpoint):
                             ('dns', 'contains', 'prod.company.tld'))
 
                 Which would match all assets with either svc.company.tld or
-                prod.company.tld in their DNS names.  Rule gropups can be nested
+                prod.company.tld in their DNS names.  Rule groups can be nested
                 as well, by supplying a new group tuple instead of a rule:
 
                 .. code-block:: python
@@ -390,7 +390,7 @@ class AssetListAPI(SCEndpoint):
                   ``sshv2``, ``tcpport``, ``udpport``, and ``xref``.
                 * Available operators are ``contains``, ``eq``, ``lt``, ``lte``,
                   ``ne``, ``gt``, ``gte``, ``regex``, ``pcre``.
-                * Group alauses are either ``any`` or ``all``.  Any is a logical
+                * Group clauses are either ``any`` or ``all``.  Any is a logical
                   or.  All is a logical and.
             scan_id (int, optional):
                 When defining an "individual" source_type, the numeric id of the

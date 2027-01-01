@@ -71,7 +71,7 @@ class GraphQLIterator(APIIterator):
     def _increment_counters(self) -> None:
         """
         Handles incrementing all of the counters that are controlling the next
-        item to be retreived.
+        item to be retrieved.
         """
         self.count += 1
         self.page_count += 1
@@ -193,7 +193,7 @@ class GraphQLSession:
             url (str):
                 The base URL to use for interfacing to the GraphQL API.
             api_key (str):
-                The API key to use to authroize all interactions with the
+                The API key to use to authorize all interactions with the
                 remote API.
             verify (bool, True):
                 Should SSL certificate verification be performed?
@@ -403,7 +403,7 @@ class GraphQLSession:
     def validate(self, query: str | StringIO) -> list[GraphQLError]:
         """
         Validates the query against the schema and returns any validation
-        errors that may have occured.
+        errors that may have occurred.
 
         Args:
             query (str | StringIO):

@@ -646,7 +646,7 @@ class ScansAPI(TIOEndpoint):
             credentials (dict, optional):
                 A list of credentials to use.
             compliance (dict, optional):
-                A list of compliance audiots to use.
+                A list of compliance audits to use.
             scanner (str, optional):
                 Define the scanner or scanner group uuid or name.
             schedule_scan (dict, optional):

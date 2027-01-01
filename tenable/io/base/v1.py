@@ -18,7 +18,7 @@ class TIOEndpoint(APIEndpoint):
     def _parse_filters(self, finput, filterset=None, rtype='sjson'):
         '''
         A centralized method to parse and munge the filter tuples into the
-        anticipates response.
+        anticipated response.
 
         Args:
             finput (list): The list of filter tuples

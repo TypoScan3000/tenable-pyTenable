@@ -47,7 +47,7 @@ class SystemAPI(SCEndpoint):
         Args:
             fobj (FileObject, optional):
                 The file-like object to write the diagnostics file to.  If
-                nothing is specified, a BytesIO object will be returnbed with
+                nothing is specified, a BytesIO object will be returned with
                 the file.
             options (list, optional):
                 If performing a diagnostics generation, then which items

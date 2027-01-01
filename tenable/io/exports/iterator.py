@@ -40,7 +40,7 @@ class ExportsIterator(APIIterator):
     """Chunks that have already been processed."""
 
     page: list[dict[str, Any]]
-    """Current Page (chunk) of data thats being worked on."""
+    """Current Page (chunk) of data that's being worked on."""
 
     chunk_id: int | None = None
     """Id of the chunk currently being processed."""

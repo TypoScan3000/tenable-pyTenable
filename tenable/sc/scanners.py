@@ -288,7 +288,7 @@ class ScannerAPI(SCEndpoint):
             id (int): The numeric id of the scanner.
             search (str):
                 The search string to send to the scanner.
-            results (list, optonal):
+            results (list, optional):
                 The list of results ids to test.
 
         Returns:

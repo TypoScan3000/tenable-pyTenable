@@ -101,7 +101,7 @@ class AgentExclusionsAPI(TIOEndpoint):
             ...     start_time=datetime.utcnow(),
             ...     end_time=datetime.utcnow() + timedelta(hours=1))
 
-            Creating a monthly esxclusion:
+            Creating a monthly exclusion:
 
             >>> exclusion = tio.agent_exclusions.create(
             ...     'Example Monthly Agent Exclusion',

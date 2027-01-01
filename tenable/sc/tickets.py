@@ -4,7 +4,7 @@ Tickets
 
 The following methods allow for interaction into the Tenable.sc
 :sc-api:`Ticket <Ticket.html>` API.  These items are typically seen under the
-Worklow --> Tickets section of Tenable.sc.
+Workflow --> Tickets section of Tenable.sc.
 Methods available on ``sc.tickets``:
 
 .. rst-class:: hide-signature

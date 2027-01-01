@@ -219,7 +219,7 @@ class RepositoryAPI(SCEndpoint):
         :sc-api:`repository: create <Repository.htm#repository_POST>`
 
         Args:
-            name (str): The name for the respository.
+            name (str): The name for the repository.
             allowed_ips (list, optional):
                 Allowed IPs will restrict incoming data being inserted into the
                 repository to only the IPs that exist within the configured
@@ -235,7 +235,7 @@ class RepositoryAPI(SCEndpoint):
                 unspecified is ``IPv4``.
             fulltext_search (bool, optional):
                 Should full-text searching be enabled?  This option is used for
-                IPv4, IPv6, universal, and agent repository formats and determins whether
+                IPv4, IPv6, universal, and agent repository formats and determines whether
                 the plugin output is trended along with the normalized data.  If
                 left unspecified, the default is set to ``False``.
             lce_correlation (list, optional):

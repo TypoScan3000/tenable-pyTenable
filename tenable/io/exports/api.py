@@ -187,7 +187,7 @@ class ExportsAPI(APIEndpoint):
         if len(resp) < 1:
             self._log.warning(
                 (
-                    f'{export_type} {version} export {export_uuid} encoundered an empty '
+                    f'{export_type} {version} export {export_uuid} encountered an empty '
                     f'chunk on chunk id {chunk_id}'
                 )
             )
@@ -277,7 +277,7 @@ class ExportsAPI(APIEndpoint):
 
         .. deprecated:: 1.9.0
             This method duplicates functionality that has existed within the bespoke
-            export methods since 1.4.x. Thereforce this method has been flagged for
+            export methods since 1.4.x. Therefore this method has been flagged for
             removal. Please switch to using the appropriate export method and pass
             ``iterator=None`` in order to return a UUID instead of ``ExportIterator``.
 
@@ -862,7 +862,7 @@ class ExportsAPI(APIEndpoint):
                 Returns findings that have been resurfaced on or after this datetime.
             time_taken_to_fix:
                 Returns findings based on how long that it took the organization to
-                resolve. The export will only inclucled ``FIXED`` findings when this
+                resolve. The export will only include ``FIXED`` findings when this
                 filter is applied.  Supported keys are
                 ``lte`` for *Less Than or Equal to* or
                 ``gte`` for *Greater Than or Equal to*.

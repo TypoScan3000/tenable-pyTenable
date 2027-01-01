@@ -79,10 +79,10 @@ class AuditLogAPI(TIOEndpoint):
                 unspecified, the default is `and`.
 
             sort (str, optional):
-                Should any soerting be performed on the resulting data?  The
+                Should any sorting be performed on the resulting data?  The
                 format is `FIELD_NAME:DIRECTION`.  For example, supplying
                 `received:desc` would sort the results by the received field in
-                descencing order.
+                descending order.
 
             token (str, optional):
                 The `next` token to request the next page.

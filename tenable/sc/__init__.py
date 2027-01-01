@@ -290,9 +290,9 @@ class TenableSC(APIPlatform):  # noqa PLR0904
         Basic Session Authentication
         """
         warnings.warn(
-            'Session based authentication to Security Center will be removed'
-            "in later iterations of the library as it's no longer an"
-            'oficially recommended method of authentication to SC.',
+            'Session based authentication to Security Center will be removed '
+            "in later iterations of the library as it's no longer an "
+            'officially recommended method of authentication to SC.',
             DeprecationWarning,
             stacklevel=2,
         )
@@ -312,8 +312,8 @@ class TenableSC(APIPlatform):  # noqa PLR0904
         if not serialization:
             raise ModuleNotFoundError(
                 (
-                    'Cryptyography library is required for PKCS12 certificate usage. '
-                    'You can either install it with manually or install pytenable with '
+                    'Cryptography library is required for PKCS12 certificate usage. '
+                    'You can either install it manually or install pytenable with '
                     '"pytenable[pkcs12]" to install the optional dependencies.'
                 ),
                 name='cryptography',

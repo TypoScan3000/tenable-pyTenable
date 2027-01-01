@@ -530,7 +530,7 @@ class CredentialAPI(SCEndpoint):
                 If enabled, informs the scanners to use key-based auth for SSH
                 connections instead of password auth.
             thycotic_secret_name (str, optional):
-                The secret name value on the Tycotic server.
+                The secret name value on the Thycotic server.
             thycotic_url (str, optional):
                 The absolute URL path pointing to the Thycotic secret server.
             thycotic_username (str, optional):
@@ -555,7 +555,7 @@ class CredentialAPI(SCEndpoint):
             vault_cyberark_private_key (file, optional):
                 The fileobject containing the CyberArk client private key.
             vault_cyberark_private_key_passphrase (str, optional):
-                The passhrase for the private key.
+                The passphrase for the private key.
             vault_folder (str, optional):
                 The folder to use within CyberArk for credential retrieval.
             vault_host (str, optional):
@@ -833,7 +833,7 @@ class CredentialAPI(SCEndpoint):
                 If enabled, informs the scanners to use key-based auth for SSH
                 connections instead of password auth.
             thycotic_secret_name (str, optional):
-                The secret name value on the Tycotic server.
+                The secret name value on the Thycotic server.
             thycotic_url (str, optional):
                 The absolute URL path pointing to the Thycotic secret server.
             thycotic_username (str, optional):
@@ -858,7 +858,7 @@ class CredentialAPI(SCEndpoint):
             vault_cyberark_private_key (file, optional):
                 The fileobject containing the CyberArk client private key.
             vault_cyberark_private_key_passphrase (str, optional):
-                The passhrase for the private key.
+                The passphrase for the private key.
             vault_folder (str, optional):
                 The folder to use within CyberArk for credential retrieval.
             vault_host (str, optional):
